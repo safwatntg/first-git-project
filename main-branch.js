@@ -7,3 +7,4 @@ console.log("X + Y = ", x + y);
 console.log("Git is fun!");
 console.log("Git is not fun!");
 console.log("Hala is not Gitting!");
+console.log("lamis");
