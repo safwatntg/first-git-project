@@ -24,4 +24,3 @@ console.log("Hala is not Gitting!");
 console.log("adam mahmoude is added ");
 
 console.log("Safwat 3mk ya Ahmed + minus");
->>>>>>> 1829fd5c2fa4793e3a87d2dfa53eb784ac41ab7b
