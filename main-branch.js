@@ -30,3 +30,5 @@ console.log("Send Help!!");
 
 console.log("ألف سلامة عليكي يا حلا");
 console.log("allah ysalemk ya eng safwat");
+console.log("allah ysalemk ya eng safwat");
+
