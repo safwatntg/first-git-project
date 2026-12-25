@@ -29,3 +29,4 @@ console.log("Safwat 3mk ya Ahmed + minus");
 console.log("Send Help!!");
 
 console.log("ألف سلامة عليكي يا حلا");
+console.log("allah ysalemk ya eng safwat");
